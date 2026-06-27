@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:id="@+id/home" android:title="@string/home" />
+	<item android:id="@+id/inet" android:title="@string/inet" />
+	<item android:id="@+id/reload" android:title="@string/reload" />
+	<item android:id="@+id/night" android:title="@string/night" />
+	<item android:id="@+id/read" android:title="@string/read" />
+	<item android:id="@+id/source" android:title="@string/source" />
+	<item android:id="@+id/cpurl" android:title="@string/cpurl" />
+	<item android:id="@+id/psurl" android:title="@string/psurl" />
+	<item android:id="@+id/setup" android:title="@string/setup" />
+	<item android:id="@+id/exit" android:title="@string/exit" />
+</menu>

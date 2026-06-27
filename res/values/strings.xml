@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">aWebRead</string>
+	<string name="home">Home</string>
+	<string name="inet">Intranet</string>
+	<string name="reload">Reload</string>
+	<string name="night">Night</string>
+	<string name="read">Read</string>
+	<string name="source">Source</string>
+	<string name="cpurl">Copy URL</string>
+	<string name="psurl">Paste URL</string>
+	<string name="setup">Settings</string>
+	<string name="exit">Exit</string>
+	<string name="mode">Mode</string>
+	<string name="open">Open</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+	<EditTextPreference
+		android:key="appHost"
+		android:defaultValue="vera5.tk"
+		android:title="App Host"
+        />
+	<EditTextPreference
+		android:key="inetHost"
+		android:defaultValue="opd.lan"
+		android:title="Intranet Host"
+        />
+</PreferenceScreen>
